@@ -1,0 +1,17 @@
+# Binary / build artifacts
+mandelbulb
+*.o
+*.out
+*.exe
+
+# Logs
+program_output.log
+
+# IDE / editor
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Backup / temp
+*~
